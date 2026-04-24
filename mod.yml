@@ -1,0 +1,69 @@
+title: French-adjustment-for-ReFined [KH2]
+originalAuthor: Napstio
+description: Corrige certain fichiers de voix trop rapident où qui ne collent pas.
+
+assets:
+- name: voice/bg/battle/al0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/al0_sora.win32.scd
+- name: voice/bg/battle/bb0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/bb0_sora.win32.scd
+- name: voice/bg/battle/ca0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/ca0_sora.win32.scd
+- name: voice/bg/battle/dc0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/dc0_sora.win32.scd
+- name: voice/bg/battle/eh0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/eh0_sora.win32.scd
+- name: voice/bg/battle/hb0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/hb0_sora.win32.scd
+- name: voice/bg/battle/he0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/he0_sora.win32.scd
+- name: voice/bg/battle/lk0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/lk0_sora.win32.scd
+- name: voice/bg/battle/mu0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/mu0_sora.win32.scd
+- name: voice/bg/battle/nm0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/nm0_sora.win32.scd
+- name: voice/bg/battle/po0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/po0_sora.win32.scd
+- name: voice/bg/battle/tr0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/tr0_sora.win32.scd
+- name: voice/bg/battle/wi0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/wi0_sora.win32.scd
+- name: voice/bg/battle/tt0_sora.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/battle/tt0_sora.win32.scd
+- name: voice/bg/event/lmmu403sr.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/event/lmmu403sr.win32.scd
+- name: voice/bg/event/tr10211sr.win32.scd
+  method: copy
+  source:
+  - name: voice/bg/event/tr10211sr.win32.scd
